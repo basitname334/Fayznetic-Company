@@ -2,7 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 
 const REASONS = [
-  "Built for real operations \u2014 not demos",
+  "Built for real operations — not demos",
   "Clear documentation & governance from day one",
   "Program-ready delivery for institutions",
   "No vendor lock-in or black-box solutions",

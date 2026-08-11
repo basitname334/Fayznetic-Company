@@ -7,8 +7,8 @@ import SectionIntro from "../../components/ui/SectionIntro.jsx";
 import CTA from "../../components/sections/CTA/CTA.jsx";
 
 const STATS = [
-  { value: "62%", label: "of callers won\u2019t leave a voicemail" },
-  { value: "85%", label: "of customers won\u2019t call back after a missed call" },
+  { value: "62%", label: "of callers won’t leave a voicemail" },
+  { value: "85%", label: "of customers won’t call back after a missed call" },
   { value: "3x", label: "more leads converted with immediate response" },
 ];
 
@@ -23,7 +23,7 @@ const CAPABILITIES = [
     icon: CheckCircle2,
     title: "Qualifies Inquiries",
     description:
-      "Asks the right questions to understand caller intent, urgency, and fit \u2014 then acts accordingly.",
+      "Asks the right questions to understand caller intent, urgency, and fit — then acts accordingly.",
   },
   {
     icon: Calendar,
@@ -44,19 +44,19 @@ const INDUSTRIES = [
     icon: Building2,
     title: "Professional Services",
     description:
-      "Law firms, accounting offices, consultants \u2014 handle intake and scheduling without interrupting billable work.",
+      "Law firms, accounting offices, consultants — handle intake and scheduling without interrupting billable work.",
   },
   {
     icon: Stethoscope,
     title: "Healthcare & Clinics",
     description:
-      "Medical offices, dental clinics, wellness centres \u2014 HIPAA-aware call handling and appointment booking.",
+      "Medical offices, dental clinics, wellness centres — HIPAA-aware call handling and appointment booking.",
   },
   {
     icon: Users,
     title: "SMBs & Local Business",
     description:
-      "Any business that relies on inbound calls to drive revenue \u2014 from trades to real estate to retail.",
+      "Any business that relies on inbound calls to drive revenue — from trades to real estate to retail.",
   },
 ];
 
@@ -77,7 +77,7 @@ const PROCESS = [
     number: "03",
     title: "Go Live",
     description:
-      "Flip the switch. Your AI receptionist starts answering calls immediately \u2014 fully monitored and adjustable.",
+      "Flip the switch. Your AI receptionist starts answering calls immediately — fully monitored and adjustable.",
   },
 ];
 

@@ -12,7 +12,7 @@ const ITEMS = [
   {
     title: "Build & Deploy",
     description:
-      "End-to-end delivery of AI automation systems \u2014 from architecture to production handoff.",
+      "End-to-end delivery of AI automation systems — from architecture to production handoff.",
   },
   {
     title: "Program Delivery",

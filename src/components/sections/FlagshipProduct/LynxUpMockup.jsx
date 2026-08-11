@@ -32,7 +32,7 @@ const CANDIDATES = [
   {
     title: "The Sales & Support Scaler",
     body:
-      "Heads of Customer Experience or Sales. They need to handle thousands of concurrent calls and recover debts or close deals at scale. They want automation that doesn\u2019t sound robotic.",
+      "Heads of Customer Experience or Sales. They need to handle thousands of concurrent calls and recover debts or close deals at scale. They want automation that doesn’t sound robotic.",
   },
 ];
 

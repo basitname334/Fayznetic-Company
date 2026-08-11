@@ -5,9 +5,9 @@ import FlowingWaves from "../../ui/FlowingWaves.jsx";
 import Button from "../../buttons/Button.jsx";
 
 export default function CTA({
-  title = "Let\u2019s Identify Your",
+  title = "Let’s Identify Your",
   highlight = "Highest-ROI Automation",
-  description = "Start with a free consultation. We\u2019ll map your workflows and show you exactly where AI can create the most value.",
+  description = "Start with a free consultation. We’ll map your workflows and show you exactly where AI can create the most value.",
   buttonLabel = "Book a Discovery Call",
   buttonTo = "/contact",
   buttonIcon = CalendarDays,

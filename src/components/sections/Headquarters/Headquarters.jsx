@@ -36,7 +36,7 @@ export default function Headquarters() {
             <div className="hidden h-full w-full flex-col items-center justify-center gap-3 text-white/30">
               <Building2 size={44} />
               <span className="text-[13px] font-medium">
-                Fayznetic HQ \u2014 100-388 1st Ave, Kamloops
+                Fayznetic HQ — 100-388 1st Ave, Kamloops
               </span>
             </div>
           </motion.div>

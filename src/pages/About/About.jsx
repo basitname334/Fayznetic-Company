@@ -30,7 +30,7 @@ export default function About() {
       <CTA
         title="Want to Work With Us?"
         highlight=""
-        description="Let\u2019s explore how we can help you build automation that lasts."
+        description="Let’s explore how we can help you build automation that lasts."
         buttonLabel="Contact Us"
         buttonTo="/contact"
         buttonIcon={null}

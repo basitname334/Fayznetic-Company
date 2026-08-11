@@ -1,7 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { Linkedin, Twitter, MapPin, Phone, Mail } from "lucide-react";
-import Button from "../../buttons/Button.jsx";
+import { Button } from "@/components/ui/button";
+import { Separator } from "@/components/ui/separator";
 
 const COMPANY_LINKS = [
   { id: "about", label: "About", to: "/about" },
@@ -76,14 +77,14 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Phone size={18} className="shrink-0" />
-                <a href="tel:+12269900188" className="hover:text-white">
-                  +1 (226) 990-0188
+                <a href="tel:+923042003366" className="hover:text-white">
+                  +92 304 2003366
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={18} className="shrink-0" />
-                <a href="mailto:info@fayznetic.ca" className="hover:text-white">
-                  info@fayznetic.ca
+                <a href="mailto:info@fayznetic.com" className="hover:text-white">
+                  info@fayznetic.com
                 </a>
               </li>
             </ul>
@@ -95,7 +96,8 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 sm:flex-row">
+        <Separator className="mt-14" />
+        <div className="mt-8 flex flex-col items-center justify-between gap-4 sm:flex-row">
           <p className="text-[14px] text-white/40">
             © {new Date().getFullYear()} Fayznetic. All rights reserved.
           </p>

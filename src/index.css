@@ -2,12 +2,41 @@
 @tailwind components;
 @tailwind utilities;
 
-html {
-  scroll-behavior: smooth;
-}
+@layer base {
+  :root {
+    --background: 222 47% 4%;
+    --foreground: 40 20% 96%;
+    --card: 222 40% 7%;
+    --card-foreground: 40 20% 96%;
+    --popover: 222 40% 7%;
+    --popover-foreground: 40 20% 96%;
+    --primary: 38 28% 90%;
+    --primary-foreground: 222 47% 4%;
+    --secondary: 222 30% 14%;
+    --secondary-foreground: 40 20% 96%;
+    --muted: 222 25% 12%;
+    --muted-foreground: 220 10% 65%;
+    --accent: 36 45% 63%;
+    --accent-foreground: 222 47% 4%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 15% 22%;
+    --input: 220 15% 28%;
+    --ring: 36 45% 63%;
+    --radius: 0.75rem;
+  }
 
-body {
-  @apply bg-ink-900 text-white font-body antialiased;
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ink-900 text-foreground font-body antialiased;
+  }
 }
 
 ::selection {

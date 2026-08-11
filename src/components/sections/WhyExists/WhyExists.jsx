@@ -5,7 +5,7 @@ import WhyExistsDiagram from "./WhyExistsDiagram.jsx";
 const PARAGRAPHS = [
   "Fayznetic was founded to address a growing problem in automation: systems that look impressive in demos but fail in real-world operations.",
   "Too many organizations invest in automation tools that promise efficiency but introduce fragility. Workflows that don't scale, systems that break under pressure, and AI solutions that create more work than they save. The issue isn't the technology. It's the approach.",
-  "We believe automation should be built for operations, not presentations. It should reduce complexity, scale reliably, and improve over time \u2014 not require constant oversight or maintenance.",
+  "We believe automation should be built for operations, not presentations. It should reduce complexity, scale reliably, and improve over time — not require constant oversight or maintenance.",
 ];
 
 export default function WhyExists() {

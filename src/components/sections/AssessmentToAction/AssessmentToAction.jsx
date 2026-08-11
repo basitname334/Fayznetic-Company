@@ -20,7 +20,7 @@ const ITEMS = [
     icon: Wrench,
     title: "Build, Deploy & Handoff",
     description:
-      "From prototype to production \u2014 we build, test, document, and hand off reliable AI systems.",
+      "From prototype to production — we build, test, document, and hand off reliable AI systems.",
   },
 ];
 
@@ -30,7 +30,7 @@ export default function AssessmentToAction() {
       <div className="container-page">
         <SectionIntro
           title="From Assessment to Action"
-          description="A practical approach built for clarity, compliance, and execution \u2014 not just prototypes."
+          description="A practical approach built for clarity, compliance, and execution — not just prototypes."
         />
         <div className="mt-16 grid grid-cols-1 gap-6 md:grid-cols-3">
           {ITEMS.map((item, i) => (

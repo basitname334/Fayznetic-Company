@@ -10,7 +10,12 @@ import {
   FileCheck,
 } from "lucide-react";
 import SectionIntro from "../../ui/SectionIntro.jsx";
-import AccordionItem from "../../ui/AccordionItem.jsx";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 
 const ITEMS = [
   {
@@ -23,7 +28,7 @@ const ITEMS = [
     icon: Scale,
     title: "Governance & ethics",
     answer:
-      "Governance, ethics, privacy, and bias are assessed in Step 2 of every engagement \u2014 before any architecture or implementation work begins.",
+      "Governance, ethics, privacy, and bias are assessed in Step 2 of every engagement — before any architecture or implementation work begins.",
   },
   {
     icon: MapPin,
@@ -71,16 +76,24 @@ export default function ComplianceTrust() {
         <div className="pt-16">
           <SectionIntro
             title="Compliance & Trust"
-            description="Reliability, privacy, and research security are part of the work \u2014 not an afterthought."
+            description="Reliability, privacy, and research security are part of the work — not an afterthought."
           />
         </div>
 
-        <div className="mx-auto mt-14 flex max-w-3xl flex-col gap-4">
-          {ITEMS.map((item) => (
-            <AccordionItem key={item.title} icon={item.icon} title={item.title}>
-              {item.answer}
-            </AccordionItem>
-          ))}
+        <div className="mx-auto mt-14 max-w-3xl">
+          <Accordion type="single" collapsible className="flex flex-col gap-4">
+            {ITEMS.map((item) => (
+              <AccordionItem key={item.title} value={item.title}>
+                <AccordionTrigger>
+                  <span className="flex items-center gap-3">
+                    <item.icon size={19} className="shrink-0 text-white/80" />
+                    {item.title}
+                  </span>
+                </AccordionTrigger>
+                <AccordionContent>{item.answer}</AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
         </div>
 
         <div className="mx-auto mt-10 max-w-2xl text-center text-[14px] leading-relaxed text-white/45">

@@ -75,7 +75,7 @@ export default function Partnerships() {
               className="mt-6 text-[17px] leading-relaxed text-white/65"
             >
               These partnerships strengthen our ability to bridge research,
-              automation, and deployment \u2014 delivering AI that performs
+              automation, and deployment — delivering AI that performs
               beyond demos and into real-world operations.
             </motion.p>
 

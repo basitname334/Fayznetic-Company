@@ -7,8 +7,8 @@ export default function Contact() {
   return (
     <>
       <PageHeader
-        title="Let\u2019s Talk"
-        description="Tell us what you're trying to automate \u2014 we'll handle the rest."
+        title="Let’s Talk"
+        description="Tell us what you're trying to automate — we'll handle the rest."
       />
       <ContactSection />
       <WhatToExpect />

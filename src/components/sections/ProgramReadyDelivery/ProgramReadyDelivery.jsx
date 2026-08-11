@@ -27,7 +27,7 @@ const ITEMS = [
     icon: ShieldCheck,
     title: "Governance Built-In",
     description:
-      "Privacy, ethics, and risk considerations are addressed early \u2014 not after deployment.",
+      "Privacy, ethics, and risk considerations are addressed early — not after deployment.",
   },
 ];
 

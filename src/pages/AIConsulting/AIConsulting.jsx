@@ -20,7 +20,7 @@ export default function AIConsulting() {
         eyebrow="FAYZNETIC CONSULTING"
         title="AI Strategy &"
         highlight="Automation Consulting"
-        description="We help organizations identify where AI creates real value \u2014 and deliver reliable systems with clear governance, timelines, and measurable outcomes."
+        description="We help organizations identify where AI creates real value — and deliver reliable systems with clear governance, timelines, and measurable outcomes."
       >
         <div className="flex flex-col items-center gap-6">
           <div className="flex flex-col items-center gap-4 sm:flex-row">
@@ -48,7 +48,7 @@ export default function AIConsulting() {
       <FAQSection />
 
       <CTA
-        title="Let\u2019s Talk"
+        title="Let’s Talk"
         highlight=""
         description="Ready to explore how AI can create real value for your organization? Let's start with a conversation."
         buttonLabel="Book a Consultation"

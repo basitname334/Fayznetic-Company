@@ -1,6 +1,11 @@
 import React from "react";
 import { motion } from "framer-motion";
-import AccordionItem from "../../ui/AccordionItem.jsx";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 
 const FAQS = [
   {
@@ -11,7 +16,7 @@ const FAQS = [
   {
     question: "Can you work with sensitive data?",
     answer:
-      "Yes. We follow privacy-first principles \u2014 data minimization, no third-party sharing, and compliance with PIPEDA and relevant provincial regulations.",
+      "Yes. We follow privacy-first principles — data minimization, no third-party sharing, and compliance with PIPEDA and relevant provincial regulations.",
   },
   {
     question: "Do you support university labs and funded programs?",
@@ -21,12 +26,12 @@ const FAQS = [
   {
     question: "Do you assess governance, ethics, and bias?",
     answer:
-      "Governance, ethics, privacy, and bias are assessed in Step 2 of every engagement \u2014 before any architecture or implementation work begins.",
+      "Governance, ethics, privacy, and bias are assessed in Step 2 of every engagement — before any architecture or implementation work begins.",
   },
   {
     question: "Can you work with existing IT systems?",
     answer:
-      "Yes. We assess your current stack in the intake phase and design solutions that integrate with \u2014 not replace \u2014 your existing infrastructure.",
+      "Yes. We assess your current stack in the intake phase and design solutions that integrate with — not replace — your existing infrastructure.",
   },
   {
     question: "What do we receive at the end?",
@@ -54,12 +59,15 @@ export default function FAQSection() {
           FAQs
         </motion.h2>
 
-        <div className="mx-auto mt-14 flex max-w-3xl flex-col gap-5">
-          {FAQS.map((faq) => (
-            <AccordionItem key={faq.question} title={faq.question} defaultOpen>
-              {faq.answer}
-            </AccordionItem>
-          ))}
+        <div className="mx-auto mt-14 max-w-3xl">
+          <Accordion type="single" collapsible defaultValue={FAQS[0].question} className="flex flex-col gap-5">
+            {FAQS.map((faq) => (
+              <AccordionItem key={faq.question} value={faq.question}>
+                <AccordionTrigger>{faq.question}</AccordionTrigger>
+                <AccordionContent>{faq.answer}</AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
         </div>
       </div>
     </section>
