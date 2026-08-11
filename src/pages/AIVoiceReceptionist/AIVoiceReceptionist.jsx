@@ -94,7 +94,7 @@ export default function AIVoiceReceptionist() {
               transition={{ duration: 0.5 }}
               className="inline-block rounded-pill border border-clay/40 px-4 py-1.5 text-[12px] font-bold tracking-wide text-clay"
             >
-              VIBESET AGENCY
+              FAYZNETIC AGENCY
             </motion.span>
 
             <motion.h1

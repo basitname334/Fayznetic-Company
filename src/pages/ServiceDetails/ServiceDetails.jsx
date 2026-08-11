@@ -6,7 +6,7 @@ import { CheckCircle2 } from "lucide-react";
 
 const SERVICE_DATA = {
   agency: {
-    title: "VibeSet Agency",
+    title: "Fayznetic Agency",
     description:
       "Custom AI automation designed for your business. We handle discovery, architecture, deployment, and ongoing optimization.",
     points: [
@@ -16,7 +16,7 @@ const SERVICE_DATA = {
     ],
   },
   consulting: {
-    title: "VibeSet Consulting",
+    title: "Fayznetic Consulting",
     description:
       "Program-ready AI advisory for institutions and SMEs. Compliance-forward guidance from assessment to implementation.",
     points: [

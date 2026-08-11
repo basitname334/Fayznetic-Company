@@ -7,9 +7,9 @@ const METHODS = [
   {
     icon: Mail,
     title: "Email Us",
-    value: "info@vibeset.ca",
+    value: "info@fayznetic.ca",
     note: "We respond instantly",
-    href: "mailto:info@vibeset.ca",
+    href: "mailto:info@fayznetic.ca",
   },
   {
     icon: Phone,

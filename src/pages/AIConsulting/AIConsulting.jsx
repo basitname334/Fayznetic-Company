@@ -5,7 +5,7 @@ import Button from "../../components/buttons/Button.jsx";
 import AssessmentToAction from "../../components/sections/AssessmentToAction/AssessmentToAction.jsx";
 import WhoWeWorkWith from "../../components/sections/WhoWeWorkWith/WhoWeWorkWith.jsx";
 import HowWeWork from "../../components/sections/HowWeWork/HowWeWork.jsx";
-import WhyVibeSetConsulting from "../../components/sections/WhyVibeSetConsulting/WhyVibeSetConsulting.jsx";
+import WhyFayzneticConsulting from "../../components/sections/WhyFayzneticConsulting/WhyFayzneticConsulting.jsx";
 import ProgramReadyDelivery from "../../components/sections/ProgramReadyDelivery/ProgramReadyDelivery.jsx";
 import ComplianceTrust from "../../components/sections/ComplianceTrust/ComplianceTrust.jsx";
 import ReportingDocumentation from "../../components/sections/ReportingDocumentation/ReportingDocumentation.jsx";
@@ -17,7 +17,7 @@ export default function AIConsulting() {
   return (
     <>
       <PageHeader
-        eyebrow="VIBESET CONSULTING"
+        eyebrow="FAYZNETIC CONSULTING"
         title="AI Strategy &"
         highlight="Automation Consulting"
         description="We help organizations identify where AI creates real value \u2014 and deliver reliable systems with clear governance, timelines, and measurable outcomes."
@@ -40,7 +40,7 @@ export default function AIConsulting() {
       <AssessmentToAction />
       <WhoWeWorkWith />
       <HowWeWork />
-      <WhyVibeSetConsulting />
+      <WhyFayzneticConsulting />
       <ProgramReadyDelivery />
       <ComplianceTrust />
       <ReportingDocumentation />

@@ -7,7 +7,7 @@ import { Briefcase, GraduationCap, Sparkles } from "lucide-react";
 const SERVICES = [
   {
     icon: Briefcase,
-    title: "VibeSet Agency",
+    title: "Fayznetic Agency",
     description:
       "Custom AI automation designed for your business. We handle discovery, architecture, deployment, and ongoing optimization.",
     ideal: "Enterprises, institutions, and growing teams with complex workflows.",
@@ -15,7 +15,7 @@ const SERVICES = [
   },
   {
     icon: GraduationCap,
-    title: "VibeSet Consulting",
+    title: "Fayznetic Consulting",
     description:
       "Program-ready AI advisory for institutions and SMEs. Compliance-forward guidance from assessment to implementation.",
     ideal: "Organizations seeking structured AI adoption with audit-ready documentation.",

@@ -13,7 +13,7 @@ export default function AboutIntro() {
             transition={{ duration: 0.5 }}
             className="inline-block text-[13px] font-bold tracking-wide text-white/60"
           >
-            ABOUT VIBESET
+            ABOUT FAYZNETIC
           </motion.span>
 
           <motion.p
@@ -23,14 +23,14 @@ export default function AboutIntro() {
             transition={{ duration: 0.55, delay: 0.08 }}
             className="mt-6 text-[19px] leading-relaxed text-white/65"
           >
-            VibeSet is a Canadian AI automation agency headquartered in
+            Fayznetic is a Canadian AI automation agency headquartered in
             Kamloops, British Columbia. Founded to address the gap between
-            automation demos and real-world operational performance, VibeSet
+            automation demos and real-world operational performance, Fayznetic
             operates across three service lines: Agency (custom AI workflow
             design and deployment), Consulting (AI strategy and governance
             advisory for SMEs and institutions), and Labs (pre-built AI
             products including Continuum, LynxUp, DealJin, AutoDeal, and
-            LeadHunt). VibeSet has supported clients across property
+            LeadHunt). Fayznetic has supported clients across property
             management, retail, technology, and building services sectors,
             and maintains academic partnerships with Thompson Rivers
             University, Mitacs, and the Lab2Market (L2M) program.

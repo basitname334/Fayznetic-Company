@@ -29,9 +29,9 @@ export default function CalendlyMock() {
             <path d="M6 21L14 7L22 21" stroke="#0a0e17" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" opacity="0.4" />
           </svg>
         </div>
-        <p className="text-[13px] font-semibold text-ink-950/50">VibeSet</p>
+        <p className="text-[13px] font-semibold text-ink-950/50">Fayznetic</p>
         <h3 className="text-[22px] font-extrabold leading-tight">
-          VibeSet Free Consultation
+          Fayznetic Free Consultation
         </h3>
 
         <div className="mt-2 flex w-full flex-col items-start gap-3 px-2 text-left">

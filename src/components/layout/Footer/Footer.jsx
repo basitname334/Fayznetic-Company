@@ -23,7 +23,7 @@ export default function Footer() {
                   <path d="M6 21L14 7L22 21" stroke="white" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" opacity="0.4" />
                 </svg>
               </div>
-              <span className="font-display-fallback text-[19px]">VibeSet</span>
+              <span className="font-display-fallback text-[19px]">Fayznetic</span>
             </div>
             <p className="mt-5 max-w-xs text-[15px] leading-relaxed text-white/50">
               AI-powered automation for modern businesses. Design, deploy, and
@@ -82,8 +82,8 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={18} className="shrink-0" />
-                <a href="mailto:info@vibeset.ca" className="hover:text-white">
-                  info@vibeset.ca
+                <a href="mailto:info@fayznetic.ca" className="hover:text-white">
+                  info@fayznetic.ca
                 </a>
               </li>
             </ul>
@@ -97,7 +97,7 @@ export default function Footer() {
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 sm:flex-row">
           <p className="text-[14px] text-white/40">
-            © {new Date().getFullYear()} VibeSet. All rights reserved.
+            © {new Date().getFullYear()} Fayznetic. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
             <Link to="/privacy-policy" className="text-[14px] text-white/40 hover:text-white/70">

@@ -1,13 +1,13 @@
 export const SERVICES_MENU = [
   {
     id: "agency",
-    title: "VibeSet Agency",
+    title: "Fayznetic Agency",
     description: "Custom AI automation designed for your business.",
     to: "/services/agency",
   },
   {
     id: "consulting",
-    title: "VibeSet Consulting",
+    title: "Fayznetic Consulting",
     description: "Program-ready AI advisory for institutions and SMEs.",
     to: "/services/consulting",
   },

@@ -27,7 +27,7 @@ export default function Partnerships() {
               transition={{ duration: 0.5 }}
               className="text-[17px] leading-relaxed text-white/65"
             >
-              VibeSet has been fortunate to collaborate with leading academic
+              Fayznetic has been fortunate to collaborate with leading academic
               and innovation organizations across Canada.
             </motion.p>
 

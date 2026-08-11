@@ -14,7 +14,7 @@ export default function LabDetails() {
 
   return (
     <>
-      <PageHeader eyebrow="VIBESET LABS" title={product.title} description={product.description} />
+      <PageHeader eyebrow="FAYZNETIC LABS" title={product.title} description={product.description} />
       <section className="bg-ink-950 pb-28">
         <div className="container-page flex justify-center">
           <div className="flex h-24 w-24 items-center justify-center rounded-2xl bg-white/5">

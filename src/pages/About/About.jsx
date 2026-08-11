@@ -12,10 +12,10 @@ export default function About() {
   return (
     <>
       <PageHeader
-        eyebrow="ABOUT VIBESET"
+        eyebrow="ABOUT FAYZNETIC"
         title="Building AI That"
         highlight="Actually Works"
-        description="VibeSet exists to make automation practical, ethical, and impactful."
+        description="Fayznetic exists to make automation practical, ethical, and impactful."
       >
         <Button as="link" to="/contact" variant="primary" icon={CalendarDays}>
           Book a Free Consultation

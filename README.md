@@ -1,4 +1,4 @@
-# VibeSet — Production React + Vite + Tailwind Site
+# Fayznetic — Production React + Vite + Tailwind Site
 
 ## Stack
 React 19, Vite, Tailwind CSS, React Router DOM v7, Framer Motion, Lucide React.

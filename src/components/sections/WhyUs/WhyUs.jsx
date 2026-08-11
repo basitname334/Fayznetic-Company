@@ -34,7 +34,7 @@ export default function WhyUs() {
           transition={{ duration: 0.5 }}
           className="inline-block rounded-pill border border-white/15 px-4 py-1.5 text-[12px] font-bold tracking-wide text-white/70"
         >
-          WHY VIBESET
+          WHY FAYZNETIC
         </motion.span>
 
         <motion.h2

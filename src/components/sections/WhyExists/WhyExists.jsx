@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import WhyExistsDiagram from "./WhyExistsDiagram.jsx";
 
 const PARAGRAPHS = [
-  "VibeSet was founded to address a growing problem in automation: systems that look impressive in demos but fail in real-world operations.",
+  "Fayznetic was founded to address a growing problem in automation: systems that look impressive in demos but fail in real-world operations.",
   "Too many organizations invest in automation tools that promise efficiency but introduce fragility. Workflows that don't scale, systems that break under pressure, and AI solutions that create more work than they save. The issue isn't the technology. It's the approach.",
   "We believe automation should be built for operations, not presentations. It should reduce complexity, scale reliably, and improve over time \u2014 not require constant oversight or maintenance.",
 ];
@@ -29,7 +29,7 @@ export default function WhyExists() {
             transition={{ duration: 0.55 }}
             className="font-display-fallback text-[34px] leading-tight sm:text-[40px]"
           >
-            Why VibeSet Exists
+            Why Fayznetic Exists
           </motion.h2>
           <div className="mt-4 h-px w-16 bg-white/20" />
 

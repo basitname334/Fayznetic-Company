@@ -43,7 +43,7 @@ export default function WhyExistsDiagram() {
 
       <div className="absolute left-1/2 top-[22%] -translate-x-1/2">
         <span className="inline-block rounded-pill border border-clay/50 bg-ink-900/70 px-8 py-4 text-[22px] font-bold text-sand-100 shadow-[0_0_30px_rgba(201,168,118,0.25)]">
-          VibeSet
+          Fayznetic
         </span>
       </div>
 

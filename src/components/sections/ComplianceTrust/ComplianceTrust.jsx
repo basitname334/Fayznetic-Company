@@ -89,7 +89,7 @@ export default function ComplianceTrust() {
             not publicly marketed as government-funded services.
           </p>
           <p className="mt-2">
-            VibeSet does not imply government endorsement of any product or
+            Fayznetic does not imply government endorsement of any product or
             service.
           </p>
         </div>

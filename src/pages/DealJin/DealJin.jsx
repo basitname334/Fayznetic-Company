@@ -99,7 +99,7 @@ export default function DealJin() {
               className="mt-10 flex flex-wrap items-center gap-4"
             >
               <a
-                href="https://dealjin.vibeset.ca"
+                href="https://dealjin.fayznetic.ca"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-pill bg-ink-950 px-6 py-4 text-[15px] font-bold text-white transition-colors hover:bg-ink-800"
@@ -290,7 +290,7 @@ export default function DealJin() {
         <div className="container-page">
           <div className="relative overflow-hidden rounded-3xl bg-ink-800 px-8 py-14 sm:px-14">
             <span className="absolute right-6 top-6 -rotate-2 rounded-md bg-sand-100 px-4 py-1.5 text-[11px] font-bold tracking-wide text-ink-950">
-              TOOL BY VIBESET
+              TOOL BY FAYZNETIC
             </span>
 
             <h2 className="max-w-lg font-display-fallback text-[32px] leading-tight text-white sm:text-[38px]">
@@ -299,7 +299,7 @@ export default function DealJin() {
 
             <div className="mt-9 flex flex-wrap gap-4">
               <a
-                href="https://dealjin.vibeset.ca"
+                href="https://dealjin.fayznetic.ca"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-pill bg-white px-6 py-4 text-[15px] font-bold text-ink-950 transition-colors hover:bg-sand-200"
@@ -308,7 +308,7 @@ export default function DealJin() {
                 <ArrowRight size={18} />
               </a>
               <Button as="link" to="/contact" variant="outline">
-                Book a call with VibeSet
+                Book a call with Fayznetic
               </Button>
             </div>
           </div>

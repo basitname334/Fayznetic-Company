@@ -38,7 +38,7 @@ export default function Hero() {
             custom={1}
             className="mx-auto mt-8 max-w-3xl text-[19px] leading-relaxed text-white/70"
           >
-            VibeSet helps businesses automate repetitive workflows with custom
+            Fayznetic helps businesses automate repetitive workflows with custom
             AI solutions and ready-to-deploy products. From strategy to
             implementation.
           </motion.p>

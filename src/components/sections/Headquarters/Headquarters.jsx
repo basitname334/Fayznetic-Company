@@ -25,8 +25,8 @@ export default function Headquarters() {
             className="flex aspect-[4/3] items-center justify-center overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-ink-700 via-ink-800 to-ink-950"
           >
             <img
-              src="/src/assets/images/vibeset-hq.jpg"
-              alt="VibeSet headquarters building in downtown Kamloops, BC"
+              src="/src/assets/images/fayznetic-hq.jpg"
+              alt="Fayznetic headquarters building in downtown Kamloops, BC"
               className="h-full w-full object-cover"
               onError={(e) => {
                 e.currentTarget.style.display = "none";
@@ -36,7 +36,7 @@ export default function Headquarters() {
             <div className="hidden h-full w-full flex-col items-center justify-center gap-3 text-white/30">
               <Building2 size={44} />
               <span className="text-[13px] font-medium">
-                VibeSet HQ \u2014 100-388 1st Ave, Kamloops
+                Fayznetic HQ \u2014 100-388 1st Ave, Kamloops
               </span>
             </div>
           </motion.div>
@@ -49,7 +49,7 @@ export default function Headquarters() {
               transition={{ duration: 0.5 }}
               className="text-[22px] font-bold text-white"
             >
-              VibeSet Headquarters
+              Fayznetic Headquarters
             </motion.h3>
 
             <motion.div

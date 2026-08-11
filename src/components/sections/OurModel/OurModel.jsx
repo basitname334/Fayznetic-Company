@@ -6,7 +6,7 @@ import PathCard from "../../cards/PathCard.jsx";
 const PATHS = [
   {
     icon: Briefcase,
-    title: "VibeSet Agency",
+    title: "Fayznetic Agency",
     description:
       "Custom AI automation designed for your business. We handle discovery, architecture, deployment, and ongoing optimization.",
     ideal: "Enterprises, institutions, and growing teams with complex workflows.",
@@ -14,7 +14,7 @@ const PATHS = [
   },
   {
     icon: GraduationCap,
-    title: "VibeSet Consulting",
+    title: "Fayznetic Consulting",
     description:
       "Program-ready AI advisory for institutions and SMEs. Compliance-forward guidance from assessment to implementation.",
     ideal: "Organizations seeking structured AI adoption with audit-ready documentation.",
@@ -23,7 +23,7 @@ const PATHS = [
   },
   {
     icon: FlaskConical,
-    title: "VibeSet Labs",
+    title: "Fayznetic Labs",
     description:
       "Pre-built AI products designed for immediate use. Scalable tools for businesses and consumers—from operational automation to intelligent, user-facing AI products.",
     ideal: "Teams and individuals who want fast, reliable AI solutions without custom development.",

@@ -10,7 +10,7 @@ const REASONS = [
   "End-to-end: strategy through deployment",
 ];
 
-export default function WhyVibeSetConsulting() {
+export default function WhyFayzneticConsulting() {
   return (
     <section className="bg-ink-900 py-28">
       <div className="container-page">
@@ -21,7 +21,7 @@ export default function WhyVibeSetConsulting() {
           transition={{ duration: 0.55 }}
           className="text-center font-display-fallback text-[32px] leading-tight sm:text-[38px]"
         >
-          Why VibeSet
+          Why Fayznetic
         </motion.h2>
 
         <div className="mx-auto mt-16 grid max-w-4xl grid-cols-1 gap-5 sm:grid-cols-2">
