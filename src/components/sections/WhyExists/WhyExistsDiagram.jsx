@@ -15,8 +15,8 @@ export default function WhyExistsDiagram() {
       >
         <defs>
           <linearGradient id="diagram-line" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#e9e3d4" stopOpacity="0.9" />
-            <stop offset="100%" stopColor="#c9a876" stopOpacity="0.5" />
+            <stop offset="0%" stopColor="#78c0d8" stopOpacity="0.9" />
+            <stop offset="100%" stopColor="#486080" stopOpacity="0.5" />
           </linearGradient>
         </defs>
         <path
@@ -43,7 +43,7 @@ export default function WhyExistsDiagram() {
       </svg>
 
       <div className="absolute left-1/2 top-[22%] -translate-x-1/2">
-        <span className="inline-flex items-center rounded-pill border border-clay/50 bg-sand-100/95 px-6 py-3 shadow-[0_0_30px_rgba(201,168,118,0.25)]">
+        <span className="inline-flex items-center rounded-pill border border-clay/50 bg-sand-100/95 px-6 py-3 shadow-[0_0_30px_rgba(120,192,216,0.25)]">
           <img
             src={logo}
             alt="Fayznetic"

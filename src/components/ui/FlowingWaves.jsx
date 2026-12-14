@@ -4,20 +4,20 @@ import React from "react";
  * FlowingWaves
  * GPU-friendly ambient background: layered blurred gradient "ribbons"
  * animated with CSS transforms (translate + scale), looping smoothly.
- * tone: "cool" (blue/gold, Hero) | "warm" (amber/brown, CTA)
+ * tone: "cool" (logo cyan/navy, Hero) | "warm" (deeper teal navy, CTA)
  */
 export default function FlowingWaves({ tone = "cool", className = "" }) {
   const palette =
     tone === "cool"
       ? {
-          a: "rgba(64,110,168,0.55)",
-          b: "rgba(201,168,118,0.4)",
-          c: "rgba(20,40,70,0.6)",
+          a: "rgba(120,192,216,0.45)",
+          b: "rgba(72,96,128,0.5)",
+          c: "rgba(24,48,80,0.65)",
         }
       : {
-          a: "rgba(160,120,72,0.55)",
-          b: "rgba(201,168,118,0.5)",
-          c: "rgba(60,42,26,0.6)",
+          a: "rgba(64,88,120,0.55)",
+          b: "rgba(120,192,216,0.35)",
+          c: "rgba(11,18,32,0.7)",
         };
 
   return (

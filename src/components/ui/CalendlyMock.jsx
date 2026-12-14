@@ -87,15 +87,15 @@ export default function CalendlyMock() {
                 onClick={() => setSelected(day)}
                 className={`relative mx-auto flex h-9 w-9 items-center justify-center rounded-full text-[14px] font-semibold transition-colors ${
                   isSelected
-                    ? "bg-[#0b5cd8] text-white"
+                    ? "bg-brand-navy text-white"
                     : isAvailable
-                    ? "text-[#0b5cd8] hover:bg-[#0b5cd8]/10"
+                    ? "text-brand-navy hover:bg-brand-navy/10"
                     : "text-ink-950/25"
                 }`}
               >
                 {day}
                 {isSelected && (
-                  <span className="absolute -bottom-1 h-1 w-1 rounded-full bg-[#0b5cd8]" />
+                  <span className="absolute -bottom-1 h-1 w-1 rounded-full bg-brand-navy" />
                 )}
               </button>
             );

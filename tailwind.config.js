@@ -5,19 +5,29 @@ export default {
   theme: {
     extend: {
       colors: {
+        // Logo navy depth scale
         ink: {
-          950: "#05070d",
-          900: "#0a0e17",
-          800: "#0d1220",
-          700: "#131a2b",
-          600: "#1b2438",
+          950: "#070b14",
+          900: "#0b1220",
+          800: "#111a2c",
+          700: "#18253a",
+          600: "#203858",
         },
+        // Cool light surfaces (replaces warm cream)
         sand: {
-          100: "#f4f1ea",
-          200: "#e9e3d4",
-          300: "#ded5bf",
+          100: "#eef4f8",
+          200: "#e0eaf1",
+          300: "#c5d6e4",
         },
-        clay: "#c9a876",
+        // Logo cyan accent (replaces gold/clay)
+        clay: "#78c0d8",
+        brand: {
+          cyan: "#78c0d8",
+          sky: "#90b0c8",
+          mid: "#486080",
+          navy: "#283860",
+          deep: "#183050",
+        },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

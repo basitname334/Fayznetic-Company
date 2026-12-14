@@ -4,25 +4,26 @@
 
 @layer base {
   :root {
-    --background: 222 47% 4%;
-    --foreground: 40 20% 96%;
-    --card: 222 40% 7%;
-    --card-foreground: 40 20% 96%;
-    --popover: 222 40% 7%;
-    --popover-foreground: 40 20% 96%;
-    --primary: 38 28% 90%;
-    --primary-foreground: 222 47% 4%;
-    --secondary: 222 30% 14%;
-    --secondary-foreground: 40 20% 96%;
-    --muted: 222 25% 12%;
-    --muted-foreground: 220 10% 65%;
-    --accent: 36 45% 63%;
-    --accent-foreground: 222 47% 4%;
+    /* Logo-aligned: deep navy base, cool foreground, cyan accent */
+    --background: 220 45% 6%;
+    --foreground: 204 35% 94%;
+    --card: 220 40% 8%;
+    --card-foreground: 204 35% 94%;
+    --popover: 220 40% 8%;
+    --popover-foreground: 204 35% 94%;
+    --primary: 204 40% 92%;
+    --primary-foreground: 220 45% 10%;
+    --secondary: 218 35% 16%;
+    --secondary-foreground: 204 35% 94%;
+    --muted: 218 30% 14%;
+    --muted-foreground: 210 18% 68%;
+    --accent: 195 48% 66%;
+    --accent-foreground: 220 45% 10%;
     --destructive: 0 72% 51%;
     --destructive-foreground: 0 0% 100%;
-    --border: 220 15% 22%;
-    --input: 220 15% 28%;
-    --ring: 36 45% 63%;
+    --border: 215 25% 24%;
+    --input: 215 22% 30%;
+    --ring: 195 48% 66%;
     --radius: 0.75rem;
   }
 
@@ -40,8 +41,8 @@
 }
 
 ::selection {
-  background: #c9a876;
-  color: #05070d;
+  background: #78c0d8;
+  color: #070b14;
 }
 
 .container-page {
