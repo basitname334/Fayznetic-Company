@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Clock, Video, ChevronLeft, ChevronRight } from "lucide-react";
+import logo from "../../assets/images/fayznetic-logo.png";
 
 const WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 
@@ -23,13 +24,13 @@ export default function CalendlyMock() {
       </span>
 
       <div className="flex flex-col items-center gap-3 px-8 pb-6 pt-10 text-center">
-        <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-ink-950/15">
-          <svg width="20" height="20" viewBox="0 0 28 28" fill="none">
-            <path d="M6 7L14 21L22 7" stroke="#0a0e17" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-            <path d="M6 21L14 7L22 21" stroke="#0a0e17" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" opacity="0.4" />
-          </svg>
-        </div>
-        <p className="text-[13px] font-semibold text-ink-950/50">Fayznetic</p>
+        <img
+          src={logo}
+          alt="Fayznetic"
+          className="h-8 w-auto"
+          width={160}
+          height={32}
+        />
         <h3 className="text-[22px] font-extrabold leading-tight">
           Fayznetic Free Consultation
         </h3>

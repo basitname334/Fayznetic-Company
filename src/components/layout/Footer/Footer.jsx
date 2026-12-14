@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { Linkedin, Twitter, MapPin, Phone, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
+import logo from "../../../assets/images/fayznetic-logo.png";
 
 const COMPANY_LINKS = [
   { id: "about", label: "About", to: "/about" },
@@ -17,15 +18,15 @@ export default function Footer() {
       <div className="container-page py-16">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-[1.3fr_1fr_1.3fr]">
           <div>
-            <div className="flex items-center gap-2.5">
-              <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/20">
-                <svg width="18" height="18" viewBox="0 0 28 28" fill="none">
-                  <path d="M6 7L14 21L22 7" stroke="white" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                  <path d="M6 21L14 7L22 21" stroke="white" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" opacity="0.4" />
-                </svg>
-              </div>
-              <span className="font-display-fallback text-[19px]">Fayznetic</span>
-            </div>
+            <Link to="/" aria-label="Fayznetic home" className="inline-flex">
+              <img
+                src={logo}
+                alt="Fayznetic"
+                className="h-9 w-auto brightness-0 invert"
+                width={180}
+                height={36}
+              />
+            </Link>
             <p className="mt-5 max-w-xs text-[15px] leading-relaxed text-white/50">
               AI-powered automation for modern businesses. Design, deploy, and
               scale intelligent workflows.

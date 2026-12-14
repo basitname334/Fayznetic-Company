@@ -1,5 +1,6 @@
 import React from "react";
 import FlowingWaves from "../../ui/FlowingWaves.jsx";
+import logo from "../../../assets/images/fayznetic-logo.png";
 
 export default function WhyExistsDiagram() {
   return (
@@ -42,8 +43,14 @@ export default function WhyExistsDiagram() {
       </svg>
 
       <div className="absolute left-1/2 top-[22%] -translate-x-1/2">
-        <span className="inline-block rounded-pill border border-clay/50 bg-ink-900/70 px-8 py-4 text-[22px] font-bold text-sand-100 shadow-[0_0_30px_rgba(201,168,118,0.25)]">
-          Fayznetic
+        <span className="inline-flex items-center rounded-pill border border-clay/50 bg-sand-100/95 px-6 py-3 shadow-[0_0_30px_rgba(201,168,118,0.25)]">
+          <img
+            src={logo}
+            alt="Fayznetic"
+            className="h-7 w-auto sm:h-8"
+            width={160}
+            height={32}
+          />
         </span>
       </div>
 
