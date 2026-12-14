@@ -12,9 +12,9 @@ export default function Logo({ dark = true, className = "" }) {
       <img
         src={logo}
         alt="Fayznetic"
-        className={`h-8 w-auto sm:h-9 ${dark ? "" : "brightness-0 invert"}`}
+        className="h-8 w-auto sm:h-9"
         width={180}
-        height={36}
+        height={40}
       />
     </Link>
   );

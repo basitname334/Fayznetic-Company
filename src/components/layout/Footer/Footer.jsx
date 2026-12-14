@@ -22,7 +22,7 @@ export default function Footer() {
               <img
                 src={logo}
                 alt="Fayznetic"
-                className="h-9 w-auto brightness-0 invert"
+                className="h-9 w-auto"
                 width={180}
                 height={36}
               />
